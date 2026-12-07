@@ -6,3 +6,13 @@
 - install daisyui
 - install react-router-dom
 - create a router and child routes in body
+- add a login page 
+- setup for apis 
+- install react redux and redux toolkit 
+- setup the store 
+- create a userslice
+- add redux toolkit in chrome 
+- add data into the store
+- navbar update 
+- refactor the code and constants file and create a components folder.
+
