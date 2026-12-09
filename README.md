@@ -16,5 +16,7 @@
 - navbar update 
 - refactor the code and constants file and create a components folder.
 - if user not login , please redirect to login page.
-
+- fetch the feed
+- built the user card on feed 
+- built the editprofile page
 

@@ -9,6 +9,7 @@ import { BASE_URL } from "../constants/api";
 const Login =()=>{
     const [emailId,setEmailId]=useState("karthick@123.com")
     const [password,setPassword]=useState("Karthick@123")
+    const [error,setError]=useState("")
     const navigate=useNavigate()
     const dispatch=useDispatch()
 
@@ -20,6 +21,7 @@ const Login =()=>{
         dispatch(addUser(res.data.data))
         navigate("/")
         }catch(err){
+          setError(err.response.data)
            console.log("error :",err.message)
         }
        
@@ -43,6 +45,7 @@ const Login =()=>{
   <p>{password}</p>
 </fieldset>
    </div>
+   <p className="text-red-500">{error}</p>
     <div className="card-actions justify-center mt-2">
       <button className="btn btn-primary" onClick={handleLogin}>login</button>
     </div>

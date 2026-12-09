@@ -1,7 +1,22 @@
-import { useSelector } from "react-redux";
-import { Link } from "react-router-dom";
+import { useDispatch, useSelector } from "react-redux";
+import { Link, useNavigate } from "react-router-dom";
+import axios from "axios";
+import { BASE_URL } from "../constants/api";
+import { removeUser } from "../utils/userSlice";
 const Navbar=()=>{
   const user=useSelector(store=>store.user)
+  const dispatch=useDispatch()
+  const navigate=useNavigate()
+
+  const handleLogout=async()=>{
+    try{
+     await axios.post(BASE_URL+"logout",{},{withCredentials:true})
+     dispatch(removeUser())
+     return navigate("/login")
+    }catch(err){
+      console.log(err.message)
+    }
+  }
  
     return (
       <div className="navbar bg-base-200 shadow-sm">
@@ -10,7 +25,7 @@ const Navbar=()=>{
   </div>
   {user && (
     <div className="flex gap-2 items-center">
-       <p>welcome  {user.firstName}</p>
+       <p> {user.firstName}</p>
     <div className="dropdown dropdown-end mx-4">
      
       <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar">
@@ -30,7 +45,7 @@ const Navbar=()=>{
           </Link>
         </li>
         <li><a>Settings</a></li>
-        <li><a>Logout</a></li>
+        <li><a onClick={handleLogout}>Logout</a></li>
       </ul>
     </div>
   </div>
