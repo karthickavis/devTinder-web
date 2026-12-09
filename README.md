@@ -15,4 +15,6 @@
 - add data into the store
 - navbar update 
 - refactor the code and constants file and create a components folder.
+- if user not login , please redirect to login page.
+
 
