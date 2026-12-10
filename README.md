@@ -19,4 +19,6 @@
 - fetch the feed
 - built the user card on feed 
 - built the editprofile page
+- built a connection page 
+- built a request review page and add button for accepted or rejected .
 
