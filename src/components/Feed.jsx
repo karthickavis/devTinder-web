@@ -7,11 +7,12 @@ import UserCard from "./Usercard";
 const Feed =()=>{
    const dispatch=useDispatch()
    const feed=useSelector(store=>store.feed)
+   console.log(feed)
     const fetchFeed=async()=>{
         try{
             if(feed) return;
     const res= await axios.get(BASE_URL+"user/feed",{withCredentials:true})
-   dispatch(addFeed(res.data.data))
+   dispatch(addFeed(res?.data?.data))
 
         }catch(err){
             console.log(err.message)
@@ -21,6 +22,9 @@ const Feed =()=>{
     useEffect(()=>{
        fetchFeed()
     },[])
+
+    if(!feed)return;
+    if(feed.length===0) return <h1 className="text-center font-bold text-2xl mt-3">No users </h1>
     return ( 
 
        feed && <div className="flex justify-center mt-2">

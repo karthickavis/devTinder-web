@@ -22,3 +22,7 @@
 - built a connection page 
 - built a request review page and add button for accepted or rejected .
 
+- send/ignore the user card from the feed.
+remaining:
+- signup new year.
+- ec2 testing
