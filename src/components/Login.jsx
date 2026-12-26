@@ -37,7 +37,7 @@ const Login =()=>{
     const handleSignup=async()=>{
       try{
         const res=await axios.post(BASE_URL+"signup",{firstName,lastName,emailId,password},{withCredentials:true})
-        dispatch(addUser(res.data.data))
+        // dispatch(addUser(res.data.data))
         setIsLoginOpen((value)=>!value)
         setFirstName("")
         setLastName("")
@@ -81,7 +81,7 @@ const Login =()=>{
    <div>
      <fieldset className="fieldset">
   <label className="label" htmlFor="password">Passsword</label>
-  <input type="text" id="password" className="input" value={password} onChange={(e)=>setPassword(e.target.value)} />
+  <input type="password" id="password" className="input" value={password} onChange={(e)=>setPassword(e.target.value)} />
 
 </fieldset>
    </div>
