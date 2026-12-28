@@ -19,7 +19,7 @@ const Editprofile=({user})=>{
     const editProfile=async()=>{
         setError("")
         try{
-            const res=await axios.patch(BASE_URL+"profile/edit",{firstName,lastName,age,gender,about,photoUrl},{withCredentials:true})
+            const res=await axios.patch(BASE_URL+"/profile/edit",{firstName,lastName,age,gender,about,photoUrl},{withCredentials:true})
             dispatch(addUser(res.data.data))
             setShowToast(true)
 

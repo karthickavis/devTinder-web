@@ -8,7 +8,7 @@ const Connections=()=>{
    const connection=useSelector((store)=>store.connection)
     const fetchConnetions=async()=>{
         try{
-            const res=await axios.get(BASE_URL+"user/connection",{withCredentials:true})
+            const res=await axios.get(BASE_URL+"/user/connection",{withCredentials:true})
             dispatch(addConnection(res.data.data))
 
 

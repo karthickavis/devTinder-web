@@ -21,8 +21,11 @@
 - built the editprofile page
 - built a connection page 
 - built a request review page and add button for accepted or rejected .
-
 - send/ignore the user card from the feed.
-remaining:
 - signup new year.
 - ec2 testing
+
+
+
+
+-ssh -i "devTinder_secret.pem" ubuntu@ec2-16-170-201-129.eu-north-1.compute.amazonaws.com

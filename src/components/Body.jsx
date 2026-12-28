@@ -10,7 +10,7 @@ const Body=()=>{
     const navigate=useNavigate();
     const fetchUser=async()=>{
         try{
-            const data=await axios.get(BASE_URL+"profile/view",{withCredentials:true});
+            const data=await axios.get(BASE_URL+"/profile/view",{withCredentials:true});
             dispatch(addUser(data.data))
 
         }catch(err){

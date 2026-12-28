@@ -8,7 +8,7 @@ const Requests=()=>{
     const requests=useSelector((store)=>store.requests)
     const fetchRequest=async()=>{
         try{
-            const res=await axios.get(BASE_URL+"user/request/pending",{withCredentials:true})
+            const res=await axios.get(BASE_URL+"/user/request/pending",{withCredentials:true})
             console.log(res.data.data)
             dispatch(addRequest(res.data.data))
         }catch(err){
