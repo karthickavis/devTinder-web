@@ -3,6 +3,7 @@ import { useDispatch, useSelector } from "react-redux"
 import { addConnection } from "../utils/connectionSlice"
 import axios from "axios"
 import { BASE_URL } from "../constants/api"
+import{Link} from "react-router-dom"
 const Connections=()=>{
    const dispatch=useDispatch()
    const connection=useSelector((store)=>store.connection)
@@ -35,6 +36,7 @@ const Connections=()=>{
                 {item.age && item.gender && <p>{item.age +" "+ item.gender}</p>}
                 <p>{item.about}</p>
                 </div>
+                <div><Link to={`/chat/${item._id}`}><button className="bg-amber-500 text-white px-4 py-2 rounded-2xl">Chat</button></Link></div>
             </div>
         ))}
 

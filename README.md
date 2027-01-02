@@ -1,3 +1,5 @@
+
+
 # devtinder-web
 
 - install new react project
@@ -25,7 +27,7 @@
 - signup new year.
 - ec2 testing
 
-
-
-
--ssh -i "devTinder_secret.pem" ubuntu@ec2-16-170-201-129.eu-north-1.compute.amazonaws.com
+# Real time chat using websocket(socket.io)
+- Build the ui for chat window on /chat/:targetUserId
+- setup socket.io in backend
+- npm i socket .io
